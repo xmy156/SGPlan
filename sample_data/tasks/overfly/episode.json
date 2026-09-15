@@ -1,0 +1,47 @@
+{
+  "episode_id": "task_overfly_001",
+  "env": "MSBuild2018",
+  "task": "overfly",
+  "instruction": "爬升并从前方障碍物上方越过，然后恢复原飞行高度。",
+  "instruction_unified": "Climb and fly over the obstacle, then return to the original flight altitude.",
+  "intent_labels": {
+    "action": "overfly",
+    "direction": "forward",
+    "path_shape": "vertical_arch",
+    "altitude": "climb_then_descend"
+  },
+  "source_episode": "robust_len_20m_001",
+  "trim_start_m": 5.0,
+  "evaluation_length_m": 19.998807907104492,
+  "obstacle_local": {
+    "type": "box",
+    "center_x_m": 7.0,
+    "center_y_m": 0.0,
+    "x_min_m": 6.2,
+    "x_max_m": 7.8,
+    "y_min_m": -2.0,
+    "y_max_m": 2.0,
+    "top_z_m": -1.0,
+    "height_above_flight_level_m": 1.0
+  },
+  "clearance_m": 1.0,
+  "required_peak_height_m": 2.0,
+  "gt_center_z_m": -1.9999918937683105,
+  "climb_start_x_m": 2.2,
+  "descend_end_x_m": 11.8,
+  "final_trajectory_length_m": 19.998807907104492,
+  "projection_valid_count": 100,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fov_deg": 89.90362548828125,
+  "start_position": [
+    -24.24576759338379,
+    9.352919578552246,
+    -4.071754455566406
+  ],
+  "goal_position": [
+    -5.203588962554932,
+    9.244880676269531,
+    -4.071754455566406
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "episode_id": "msbuild_field_000266",
+  "env": "MSBuild2018",
+  "task": "circle_forward_flight_level",
+  "instruction": "在操场中部中间画一个圆形轨迹，并保持高度。",
+  "instruction_unified": "Make a circular flight path over the middle-middle area of the soccer field and maintain altitude.",
+  "intent_labels": {
+    "action": "make_circle",
+    "target": "soccer_field",
+    "relation": "middle-middle area of the soccer field",
+    "direction": "front",
+    "altitude": "level",
+    "path_shape": "circle"
+  },
+  "waypoints": [
+    [
+      2.45,
+      8.58,
+      -4.0
+    ],
+    [
+      10.45,
+      8.58,
+      -4.0
+    ],
+    [
+      11.18,
+      11.32,
+      -4.0
+    ],
+    [
+      13.19,
+      13.33,
+      -4.0
+    ],
+    [
+      15.93,
+      14.06,
+      -4.0
+    ],
+    [
+      18.67,
+      13.33,
+      -4.0
+    ],
+    [
+      20.67,
+      11.32,
+      -4.0
+    ],
+    [
+      21.4,
+      8.58,
+      -4.0
+    ],
+    [
+      20.67,
+      5.85,
+      -4.0
+    ],
+    [
+      18.67,
+      3.84,
+      -4.0
+    ],
+    [
+      15.93,
+      3.11,
+      -4.0
+    ],
+    [
+      13.19,
+      3.84,
+      -4.0
+    ],
+    [
+      11.18,
+      5.85,
+      -4.0
+    ],
+    [
+      10.45,
+      8.58,
+      -4.0
+    ]
+  ],
+  "start_position": [
+    2.45,
+    8.58,
+    -4.0
+  ],
+  "goal_position": [
+    10.45,
+    8.58,
+    -4.0
+  ],
+  "files": {
+    "start_rgb": "rgb/start_rgb.png",
+    "start_depth": "depth/start_depth.npy",
+    "start_depth_preview": "start_depth_preview.png",
+    "start_pose": "start_pose.json",
+    "start_camera_info": "start_camera_info.json",
+    "poses": "poses.json",
+    "trajectory_3d": "trajectory_3d.npy",
+    "executed_trajectory_3d": "executed_trajectory_3d.npy",
+    "executed_trajectory_3d_cleaned_raw": "executed_trajectory_3d_cleaned_raw.npy",
+    "executed_trajectory_3d_100": "executed_trajectory_3d_100.npy",
+    "human_sketch_2d_raw": "human_sketch_2d_raw.npy",
+    "human_sketch_2d_100": "human_sketch_2d_100.npy",
+    "preview_human_sketch": "preview_human_sketch.png"
+  },
+  "camera": {
+    "camera_name": "0",
+    "rgb_resolution": "640x480",
+    "depth_resolution": "640x480",
+    "camera_info_file": "start_camera_info.json"
+  },
+  "capture_mode": "only_capture_rgb_and_depth_at_start"
+}

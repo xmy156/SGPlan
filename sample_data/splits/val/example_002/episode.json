@@ -1,0 +1,69 @@
+{
+  "episode_id": "msbuild_field_000375",
+  "env": "MSBuild2018",
+  "task": "straight_forward_flight_ascend",
+  "instruction": "直线向前飞到操场前方中间，并逐渐升高。",
+  "instruction_unified": "Fly straight forward to the front-middle area of the soccer field and gradually ascend.",
+  "intent_labels": {
+    "action": "fly_straight",
+    "target": "soccer_field",
+    "relation": "front-middle area of the soccer field",
+    "direction": "front",
+    "altitude": "ascend",
+    "path_shape": "straight"
+  },
+  "waypoints": [
+    [
+      10.96,
+      6.49,
+      -4.0
+    ],
+    [
+      20.99,
+      6.49,
+      -6.0
+    ],
+    [
+      31.02,
+      6.49,
+      -8.0
+    ],
+    [
+      41.04,
+      6.49,
+      -10.0
+    ]
+  ],
+  "start_position": [
+    10.96,
+    6.49,
+    -4.0
+  ],
+  "goal_position": [
+    41.04,
+    6.49,
+    -10.0
+  ],
+  "files": {
+    "start_rgb": "rgb/start_rgb.png",
+    "start_depth": "depth/start_depth.npy",
+    "start_depth_preview": "start_depth_preview.png",
+    "start_pose": "start_pose.json",
+    "start_camera_info": "start_camera_info.json",
+    "poses": "poses.json",
+    "trajectory_3d": "trajectory_3d.npy",
+    "executed_trajectory_3d": "executed_trajectory_3d.npy",
+    "executed_trajectory_3d_cleaned_raw": "executed_trajectory_3d_cleaned_raw.npy",
+    "executed_trajectory_3d_100": "executed_trajectory_3d_100.npy",
+    "human_sketch_2d_raw": "human_sketch_2d_raw.npy",
+    "human_sketch_2d_100": "human_sketch_2d_100.npy",
+    "preview_human_sketch": "preview_human_sketch.png"
+  },
+  "camera": {
+    "camera_name": "0",
+    "rgb_resolution": "640x480",
+    "depth_resolution": "640x480",
+    "camera_info_file": "start_camera_info.json"
+  },
+  "capture_mode": "only_capture_rgb_and_depth_at_start"
+}

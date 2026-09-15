@@ -1,0 +1,42 @@
+{
+  "episode_id": "task_bypass_001",
+  "env": "MSBuild2018",
+  "task": "bypass",
+  "instruction": "从障碍物左侧绕行并继续向前飞行。",
+  "instruction_unified": "Bypass the obstacle on its left side and continue forward.",
+  "intent_labels": {
+    "action": "bypass",
+    "bypass_side": "left",
+    "path_shape": "detour",
+    "altitude": "level"
+  },
+  "source_episode": "robust_len_20m_001",
+  "trim_start_m": 5.0,
+  "evaluation_length_m": 19.998401641845703,
+  "obstacle_local": {
+    "type": "cylinder",
+    "center_x_m": 7.0,
+    "center_y_m": 0.0,
+    "radius_m": 1.5,
+    "height_rule": "full_level_flight_constraint"
+  },
+  "required_bypass_side": "left",
+  "clearance_m": 1.5,
+  "minimum_gt_obstacle_distance_m": 2.897392988204956,
+  "maximum_lateral_offset_m": 3.0,
+  "final_trajectory_length_m": 19.998401641845703,
+  "projection_valid_count": 100,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fov_deg": 89.90362548828125,
+  "start_position": [
+    -24.24576759338379,
+    9.352919578552246,
+    -4.071754455566406
+  ],
+  "goal_position": [
+    -6.048405170440674,
+    9.249673843383789,
+    -4.071754455566406
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "episode_id": "task_circle_001",
+  "env": "MSBuild2018",
+  "task": "circle",
+  "source_episode": "robust_len_20m_001",
+  "trim_start_m": 5.0,
+  "evaluation_length_m": 19.93988609313965,
+  "final_trajectory_length_m": 19.93988609313965,
+  "projection_valid_count": 100,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fov_deg": 89.90362548828125,
+  "start_position": [
+    -24.24576759338379,
+    9.352919578552246,
+    -4.071754455566406
+  ],
+  "goal_position": [
+    -18.245864868164062,
+    9.318878173828125,
+    -4.071754455566406
+  ],
+  "instruction": "完成一个圆形环绕动作后继续向前飞行。",
+  "instruction_unified": "Perform a circular maneuver and then continue forward.",
+  "intent_labels": {
+    "action": "circle",
+    "circle_side": "left",
+    "path_shape": "closed_loop"
+  },
+  "circle_radius_m": 2.228169203286535,
+  "circle_approach_length_m": 3.0,
+  "circle_side": "left"
+}

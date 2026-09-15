@@ -1,0 +1,31 @@
+{
+  "episode_id": "task_straight_001",
+  "env": "MSBuild2018",
+  "task": "straight",
+  "source_episode": "robust_len_20m_001",
+  "trim_start_m": 5.0,
+  "evaluation_length_m": 20.0,
+  "final_trajectory_length_m": 20.0,
+  "projection_valid_count": 100,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fov_deg": 89.90362548828125,
+  "start_position": [
+    -24.24576759338379,
+    9.352919578552246,
+    -4.071754455566406
+  ],
+  "goal_position": [
+    -4.246090412139893,
+    9.239448547363281,
+    -4.071754455566406
+  ],
+  "instruction": "直线向前飞行并保持高度。",
+  "instruction_unified": "Fly straight forward while maintaining altitude.",
+  "intent_labels": {
+    "action": "fly_straight",
+    "direction": "forward",
+    "altitude": "level",
+    "path_shape": "straight"
+  }
+}

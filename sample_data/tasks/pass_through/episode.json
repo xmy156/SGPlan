@@ -1,0 +1,51 @@
+{
+  "episode_id": "task_passthrough_001",
+  "env": "MSBuild2018",
+  "task": "pass_through",
+  "instruction": "穿过两个禁飞区域之间的通道并保持高度。",
+  "instruction_unified": "Pass through the gap between two forbidden regions while maintaining altitude.",
+  "intent_labels": {
+    "action": "pass_through",
+    "altitude": "level",
+    "path_shape": "smooth_passage",
+    "gap_center_y_m": -4.0,
+    "gap_width_m": 2.5
+  },
+  "source_episode": "robust_len_20m_001",
+  "trim_start_m": 5.0,
+  "evaluation_length_m": 19.998754501342773,
+  "gate_x_m": 5.5,
+  "gap_center_y_m": -4.0,
+  "gap_width_m": 2.5,
+  "forbidden_zones_local": [
+    {
+      "name": "left_forbidden_zone",
+      "x_min": 4.5,
+      "x_max": 6.5,
+      "y_min": -9.25,
+      "y_max": -5.25
+    },
+    {
+      "name": "right_forbidden_zone",
+      "x_min": 4.5,
+      "x_max": 6.5,
+      "y_min": -2.75,
+      "y_max": 1.25
+    }
+  ],
+  "final_trajectory_length_m": 19.998754501342773,
+  "projection_valid_count": 100,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fov_deg": 89.90362548828125,
+  "start_position": [
+    -24.24576759338379,
+    9.352919578552246,
+    -4.071754455566406
+  ],
+  "goal_position": [
+    -5.74106502532959,
+    5.247866153717041,
+    -4.071754455566406
+  ]
+}
