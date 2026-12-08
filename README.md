@@ -1,51 +1,43 @@
 # SGPlan
 
-Official project page for:
+Official implementation of:
 
 **From Sketches to Flight: Scene-Aware 3D UAV Trajectory Generation**
 
-SGPlan is a scene-aware framework for sketch-guided 3D UAV trajectory generation. Given a first-person RGB image, an aligned depth map, and a user-drawn 2D sketch, SGPlan generates a 3D UAV trajectory consistent with both the sketch intent and the surrounding scene.
+SGPlan is a scene-aware framework for sketch-guided 3D UAV trajectory generation.
 
-## Overview
+## Method
 
-SGPlan contains two main components:
+SGPlan consists of three main components:
 
-- **Scene-Conditioned Sketch Encoder (SCSE):** associates sketch points with local visual context to infer scene-dependent route intent.
-- **Sketch-Guided Depth Encoder (SGDE):** extracts route-relevant geometric information from depth observations using the scene-conditioned sketch representation.
+- Scene-Conditioned Sketch Encoder (SCSE)
+- Sketch-Guided Depth Encoder (SGDE)
+- Conditional diffusion-based trajectory generator
 
-The resulting multimodal representation conditions a diffusion model for 3D trajectory generation.
+The visual encoder uses a frozen pretrained DINOv2 ViT-S/14 backbone, producing 384-dimensional patch features.
 
-## Results
+## Repository Structure
 
-On our AirSim benchmark, SGPlan achieves:
+- `models/`: Model architectures
+- `diffusion/`: Diffusion model components
+- `datasets/`: Dataset loading implementations
+- `training/`: Training scripts
+- `evaluation/`: Evaluation scripts
+- `sample_data/`: Representative sample data
+- `requirements.txt`: Python dependencies
 
-| Method | Success Rate (%) | Path Error (m) |
-|---|---:|---:|
-| SketchPlan | 59.2 | 7.943 |
-| EffiPlan | 78.1 | 4.767 |
-| **SGPlan** | **84.1** | **3.529** |
+## Environment
 
-We additionally evaluate SGPlan on an NVIDIA Jetson Orin for edge-device deployment.
+Install the dependencies listed in `requirements.txt`.
 
-## Sample Data
+The code currently contains dataset-specific loading components. Users must configure their own dataset paths and provide the required dataset files and DINOv2 model weights.
 
-A small subset of the dataset will be provided in `sample_data/` to illustrate the data format.
+The included legacy dataset loader uses a separate 692/78 split and should not be interpreted as the final paper dataset split.
 
-Each sample contains:
+## Data
 
-- RGB observation
-- aligned depth observation
-- 2D human sketch
-- corresponding 3D UAV trajectory
+Only representative sample data are included. The full AirSim dataset and pretrained model weights are not included.
 
-Both sketches and trajectories are represented by 100 ordered points.
+## License
 
-## Full Release
-
-This repository currently provides a lightweight preview of the SGPlan project.
-
-The complete source code, pretrained models, and full AirSim dataset will be released upon publication.
-
-## Citation
-
-Citation information will be added after publication.
+License information will be added separately.
