@@ -1,0 +1,13 @@
+# SGPlan ablation configuration
+# Describes the ablation variants used in the project.
+
+ablations:
+  - name: full_model
+    scene_conditioning: true
+    route_depth: true
+
+  - name: global_rgb_fusion
+    description: Global RGB representation replacing SCSE.
+
+  - name: wo_sgde_global_depth
+    description: Global depth representation replacing SGDE.

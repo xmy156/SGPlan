@@ -1,0 +1,34 @@
+# SGPlan model configuration
+# Values are based on the inspected model implementation.
+
+vision:
+  backbone: dinov2_vits14
+  pretrained: true
+  frozen: true
+  patch_size: 14
+  feature_dim: 384
+  input_width: 448
+  input_height: 336
+  feature_map: [384, 24, 32]
+
+sketch_encoder:
+  num_points: 100
+  input_dim: 2
+  point_feature_dim: 7
+  point_embedding_dim: 128
+  transformer_layers: 2
+  attention_heads: 4
+  dropout: 0.1
+
+trajectory:
+  length: 100
+  dimension: 3
+
+diffusion:
+  condition_dim: 256
+  training_timesteps: 100
+  beta_schedule: squaredcos_cap_v2
+
+depth_encoder:
+  module: SGDE
+  input_resolution: [480, 640]
